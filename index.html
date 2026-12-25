@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>Shorts Player - 50 Videos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.youtube.com/iframe_api"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">▶ Shorts Player</div>
+  <div class="header-info">50 Video Player</div>
+</header>
+
+<main class="container">
+
+  <section class="dashboard">
+    <h1>Multi Shorts Player</h1>
+    <p>Watch and control your YouTube Shorts.</p>
+
+    <div class="stats">
+      <div class="stat">
+        <strong id="totalCount">50</strong>
+        <span>Total Videos</span>
+      </div>
+      <div class="stat">
+        <strong id="playingCount">0</strong>
+        <span>Playing</span>
+      </div>
+      <div class="stat">
+        <strong id="loadedCount">0</strong>
+        <span>Loaded</span>
+      </div>
+    </div>
+
+    <textarea id="videoUrls"
+      placeholder="Paste YouTube Shorts URLs here, one per line..."></textarea>
+
+    <div class="controls">
+      <button id="loadBtn" class="primary">Load Videos</button>
+      <button id="autoBtn" class="success">Auto Play</button>
+      <button id="pauseBtn" class="danger">Pause All</button>
+      <button id="muteBtn">Mute All</button>
+    </div>
+
+    <div class="notice" id="status">
+      Paste your YouTube Shorts links to get started.
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="section-heading">
+      <h2>My Video Tabs</h2>
+      <span>50 Slots</span>
+    </div>
+
+    <div id="videoGrid" class="video-grid"></div>
+  </section>
+
+</main>
+
+<footer>
+  Shorts Player · Independent YouTube video embeds
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
